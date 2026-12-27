@@ -34,14 +34,10 @@
       journal: "Phys. Chem. Chem. Phys."
       year: 2021
       url: "https://doi.org/10.1039/D1CP03895H"
-    - title: "Mechanism of producing metallic nanoparticles, with an emphasis on silver and gold nanoparticles, using bottom-up methods"
-      journal: "Molecules (Review)"
-      year: 2021
-      url: "https://doi.org/10.3390/molecules26102968"
-    - title: "Are computational approaches critically important for solving real-world problems?"
-      journal: "In Silico Approaches to Macromolecular Chemistry (Elsevier)"
-      year: 2023
-      url: "https://doi.org/10.1016/B978-0-323-90995-2.00006-0"
+    - title: "Redox potentials of radicals on metal–water interfaces; diffusion-controlled processes in water are sometimes endergonic on metal surfaces"
+      journal: "Applied Surface Science"
+      year: 2026
+      url: "https://doi.org/10.1016/j.apsusc.2026.166736"
 
 - id: "catalytic-hydrolysis"
   index: "03"
@@ -56,10 +52,6 @@
     mechanisms—clarifying why subtle differences in surface electronics yield distinct catalytic
     activities and selectivities.
   publications:
-    - title: "The Effectiveness of Silver and Gold in Catalytic Homogenous and Heterogenous Borohydride Hydrolysis – a DFT Study"
-      journal: "ChemPhysChem"
-      year: 2024
-      url: "https://doi.org/10.1002/cphc.202400253"
     - title: "Hydrogen adsorption on various transition metal (111) surfaces in water: a DFT forecast"
       journal: "Phys. Chem. Chem. Phys."
       year: 2024
@@ -86,10 +78,6 @@
     nanoparticles, and how adsorption reshapes radical redox potentials—sometimes turning
     diffusion-controlled aqueous reactions endergonic on metal surfaces.
   publications:
-    - title: "Redox potentials of radicals on metal–water interfaces; diffusion-controlled processes in water are sometimes endergonic on metal surfaces"
-      journal: "Applied Surface Science"
-      year: 2026
-      url: "https://doi.org/10.1016/j.apsusc.2026.166736"
     - title: "From H₂O₂ to OH•: A First-Principles Investigation of the Heterogeneous Fenton-Like Reaction"
       journal: "ACS Omega"
       year: 2026
@@ -98,11 +86,7 @@
       journal: "Applied Surface Science"
       year: 2026
       url: "https://doi.org/10.1016/j.apsusc.2025.164689"
-    - title: "Computational investigation of charge transfer from hydroxymethyl radicals to metal surfaces suspended in water"
-      journal: "Phys. Chem. Chem. Phys."
-      year: 2025
-      url: "https://doi.org/10.1039/D5CP01927C"
     - title: "On The Nature of FeIV=Oaq in Aqueous Media: A DFT analysis"
-      journal: "ChemPhysChem (Cover Feature)"
+      journal: "ChemPhysChem"
       year: 2023
       url: "https://doi.org/10.1002/cphc.202300508"
