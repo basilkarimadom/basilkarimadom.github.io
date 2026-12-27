@@ -4,8 +4,8 @@
     <div class="eyebrow eyebrow--light">Scholarly Record · Synced with ORCID</div>
     <h1 class="page-hero__title">Publications</h1>
     <p class="page-hero__subtitle">
-      {{ site.data.publications.size }} peer-reviewed journal articles, {{ site.data.covers.size }} journal cover features,
-      and {{ site.data.book_chapters.size }} book chapter on first-principles surface chemistry, catalysis, and interfacial reactivity.
+      {{ site.data.publications.size }} peer-reviewed journal articles, {{ site.data.book_chapters.size }} book chapter,
+      and {{ site.data.covers.size }} journal cover features on first-principles surface chemistry, catalysis, and interfacial reactivity.
     </p>
   </div>
 </header>
@@ -20,43 +20,8 @@
   </div>
 </div>
 
-<!-- Cover Features -->
-<section class="section">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-header__copy">
-        <div class="eyebrow">Featured Artwork</div>
-        <h2 class="section-title">Journal Covers</h2>
-      </div>
-      <a class="text-link" href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener">
-        Google Scholar <i class="bi bi-arrow-up-right"></i>
-      </a>
-    </div>
-
-    <div class="covers-grid">
-      {% for c in site.data.covers %}
-        <article class="cover-card">
-          <a class="cover-card__img" href="{{ c.url }}" target="_blank" rel="noopener">
-            <img src="{{ c.image | relative_url }}" alt="{{ c.title | escape }}" loading="lazy" />
-          </a>
-          <div>
-            <span class="cover-card__badge">{{ c.badge | default: "Journal Cover" }}</span>
-            <h3 class="cover-card__title">{{ c.title }}</h3>
-            <div class="cover-card__sub">{{ c.journal }} · {{ c.year }}</div>
-            {% if c.url %}
-              <a class="text-link" href="{{ c.url }}" target="_blank" rel="noopener">
-                View cover feature <i class="bi bi-arrow-up-right"></i>
-              </a>
-            {% endif %}
-          </div>
-        </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- Peer-Reviewed Articles -->
-<section class="section section--alt" id="peer-reviewed">
+<!-- 1. Peer-Reviewed Publications (FIRST, text-only details, descending numbers) -->
+<section class="section" id="peer-reviewed">
   <div class="container">
     <div class="section-header">
       <div class="section-header__copy">
@@ -69,6 +34,7 @@
     </div>
 
     {% assign pubs = site.data.publications | sort: "year" | reverse %}
+    {% assign total_pubs = pubs.size %}
     {% assign years = "2026,2025,2024,2023,2022,2021" | split: "," %}
 
     <div class="pub-toolbar">
@@ -86,12 +52,12 @@
       </div>
     </div>
 
-    <div class="pub-count-bar" id="pubVisibleCount">Showing {{ pubs.size }} of {{ pubs.size }} peer-reviewed articles</div>
+    <div class="pub-count-bar" id="pubVisibleCount">Showing {{ total_pubs }} of {{ total_pubs }} peer-reviewed articles</div>
 
     <div class="pub-list">
       {% for p in pubs %}
-        {% assign num = forloop.index %}
-        <article class="pub-row" data-pub-item data-year="{{ p.year }}" data-search="{{ p.title | escape }} {{ p.journal | escape }} {{ p.authors | escape }} {{ p.year }} {{ p.doi | escape }}">
+        {% assign num = total_pubs | minus: forloop.index0 %}
+        <article class="pub-row pub-row--textonly" data-pub-item data-year="{{ p.year }}" data-search="{{ p.title | escape }} {{ p.journal | escape }} {{ p.authors | escape }} {{ p.year }} {{ p.doi | escape }}">
           <div class="pub-row__num">{% if num < 10 %}0{% endif %}{{ num }}</div>
 
           <div>
@@ -135,27 +101,14 @@
               {% endif %}
             </div>
           </div>
-
-          <div class="pub-row__right">
-            {% if p.ga %}
-              <a class="pub-row__ga" href="{{ p.ga | relative_url }}" data-lightbox="{{ p.ga | relative_url }}" data-caption="{{ p.title | escape }} — {{ p.journal }} ({{ p.year }})">
-                <img src="{{ p.ga | relative_url }}" alt="Graphical abstract for {{ p.title | escape }}" loading="lazy" />
-              </a>
-            {% else %}
-              <div class="pub-row__ga-placeholder">
-                <span>{{ p.year }}</span>
-                <strong>{{ p.journal }}</strong>
-              </div>
-            {% endif %}
-          </div>
         </article>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<!-- Book Chapters -->
-<section class="section" id="book-chapters">
+<!-- 2. Book Chapters (text-only, no image) -->
+<section class="section section--alt" id="book-chapters">
   <div class="container">
     <div class="section-header">
       <div class="section-header__copy">
@@ -165,9 +118,11 @@
     </div>
 
     <div class="pub-list">
+      {% assign total_chapters = site.data.book_chapters.size %}
       {% for p in site.data.book_chapters %}
-        <article class="pub-row">
-          <div class="pub-row__num">B1</div>
+        {% assign cnum = total_chapters | minus: forloop.index0 %}
+        <article class="pub-row pub-row--textonly">
+          <div class="pub-row__num">B{{ cnum }}</div>
           <div>
             <h3 class="pub-row__title">
               <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>
@@ -183,12 +138,45 @@
               <a class="pub-action" href="{{ p.url }}" target="_blank" rel="noopener">
                 <i class="bi bi-box-arrow-up-right"></i> DOI: {{ p.doi }}
               </a>
+              {% if p.doi %}
+                <button class="pub-action" type="button" data-copy="{{ p.doi }}" data-copy-label="DOI copied: {{ p.doi }}">
+                  <i class="bi bi-clipboard"></i> Copy DOI
+                </button>
+              {% endif %}
             </div>
           </div>
-          <div class="pub-row__right">
-            {% if p.ga %}
-              <a class="pub-row__ga" href="{{ p.ga | relative_url }}" data-lightbox="{{ p.ga | relative_url }}" data-caption="{{ p.title | escape }} — {{ p.book }} ({{ p.year }})">
-                <img src="{{ p.ga | relative_url }}" alt="Graphical abstract" loading="lazy" />
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 3. Journal Covers (only images kept on this page) -->
+<section class="section" id="covers">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">Featured Artwork</div>
+        <h2 class="section-title">Journal Covers</h2>
+      </div>
+      <a class="text-link" href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener">
+        Google Scholar <i class="bi bi-arrow-up-right"></i>
+      </a>
+    </div>
+
+    <div class="covers-grid">
+      {% for c in site.data.covers %}
+        <article class="cover-card">
+          <a class="cover-card__img" href="{{ c.url }}" target="_blank" rel="noopener">
+            <img src="{{ c.image | relative_url }}" alt="{{ c.title | escape }}" loading="lazy" />
+          </a>
+          <div>
+            <span class="cover-card__badge">{{ c.badge | default: "Journal Cover" }}</span>
+            <h3 class="cover-card__title">{{ c.title }}</h3>
+            <div class="cover-card__sub">{{ c.journal }} · {{ c.year }}</div>
+            {% if c.url %}
+              <a class="text-link" href="{{ c.url }}" target="_blank" rel="noopener">
+                View cover feature <i class="bi bi-arrow-up-right"></i>
               </a>
             {% endif %}
           </div>

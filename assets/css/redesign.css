@@ -2351,3 +2351,15 @@ p {
   display: flex;
   justify-content: center;
 }
+
+/* Text-only publication rows (no graphical abstract column) */
+.pub-row--textonly {
+  grid-template-columns: 48px minmax(0, 1fr);
+  padding: 1.45rem 1.65rem;
+}
+
+@media (max-width: 600px) {
+  .pub-row--textonly {
+    grid-template-columns: 1fr;
+  }
+}
