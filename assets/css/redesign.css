@@ -2343,3 +2343,10 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+/* News "More on X" button row */
+.updates-more {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
