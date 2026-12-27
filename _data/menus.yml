@@ -1,4 +1,4 @@
-# Primary navigation menu (7-item structure preserved; Research & Team now dedicated pages)
+# Primary navigation menu (7-item structure preserved; Research, Team & Contacts are separate pages)
 header:
   - title: Home
     url: /#home
@@ -13,4 +13,4 @@ header:
   - title: Gallery
     url: /gallery
   - title: Contacts
-    url: /#contacts
+    url: /contacts/

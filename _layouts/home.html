@@ -2,7 +2,7 @@
 layout: base
 ---
 
-<!-- Editorial Quantum Surface Hero -->
+<!-- Minimalist Editorial Quantum Surface Hero (single-column, Profile CTA only) -->
 <header class="hero" id="home">
   <div class="hero__glow" aria-hidden="true"></div>
 
@@ -46,7 +46,6 @@ layout: base
       <line x1="330" y1="298" x2="270" y2="402" />
       <line x1="450" y1="298" x2="390" y2="402" />
     </g>
-    <!-- Lattice nodes (metal surface atoms) -->
     <g fill="#0f161d" stroke="rgba(116,184,173,0.65)" stroke-width="1.4">
       <circle cx="90" cy="90" r="7" />
       <circle cx="210" cy="90" r="8" />
@@ -65,14 +64,13 @@ layout: base
       <circle cx="390" cy="402" r="8" />
       <circle cx="510" cy="402" r="6" />
     </g>
-    <!-- Adsorbate highlight ring -->
     <circle cx="270" cy="194" r="34" stroke="rgba(176,128,55,0.32)" stroke-width="1" stroke-dasharray="4 4" />
     <circle cx="330" cy="298" r="28" stroke="rgba(116,184,173,0.35)" stroke-width="1" stroke-dasharray="3 4" />
     <circle cx="270" cy="194" r="3.5" fill="#b08037" />
     <circle cx="330" cy="298" r="3.5" fill="#74b8ad" />
   </svg>
 
-  <div class="container hero__inner">
+  <div class="container hero__inner hero__inner--solo">
     <div>
       <div class="eyebrow eyebrow--light hero__eyebrow">{{ page.header.eyebrow | default: "Postdoctoral Researcher · CEITEC, Masaryk University" }}</div>
 
@@ -86,18 +84,13 @@ layout: base
 
       <p class="hero__lead">{{ page.header.text }}</p>
 
-      <div class="hero__actions">
-        {% if page.header.primary_action %}
-          <a class="btn btn--light" href="{{ page.header.primary_action.url | relative_url }}">
-            {{ page.header.primary_action.label }} <i class="bi bi-arrow-right"></i>
+      {% if page.header.action %}
+        <div class="hero__actions">
+          <a class="btn btn--light" href="{{ page.header.action.url | relative_url }}">
+            {{ page.header.action.label }} <i class="bi bi-arrow-right"></i>
           </a>
-        {% endif %}
-        {% if page.header.secondary_action %}
-          <a class="btn btn--ghost-light" href="{{ page.header.secondary_action.url | relative_url }}">
-            {{ page.header.secondary_action.label }}
-          </a>
-        {% endif %}
-      </div>
+        </div>
+      {% endif %}
 
       <div class="hero__profiles">
         <a class="hero__profile-link" href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener">
@@ -117,30 +110,6 @@ layout: base
         </a>
       </div>
     </div>
-
-    <aside class="hero__aside" aria-label="At a glance">
-      <div class="hero-card">
-        <img class="hero-card__portrait" src="{{ '/assets/img/basil.jpg' | relative_url }}" alt="Portrait of Basil Raju Karimadom" />
-        <div class="hero-card__label">Current Position</div>
-        <div class="hero-card__value">Radek Marek Research Group</div>
-        <div class="hero-card__meta">CEITEC · Masaryk University<br />Brno, Czech Republic</div>
-
-        <div class="hero-stats">
-          <div>
-            <div class="hero-stat__num">{{ site.data.publications.size }}</div>
-            <div class="hero-stat__label">Articles</div>
-          </div>
-          <div>
-            <div class="hero-stat__num">{{ site.data.covers.size }}</div>
-            <div class="hero-stat__label">Covers</div>
-          </div>
-          <div>
-            <div class="hero-stat__num">{{ site.data.book_chapters.size }}</div>
-            <div class="hero-stat__label">Chapter</div>
-          </div>
-        </div>
-      </div>
-    </aside>
   </div>
 </header>
 

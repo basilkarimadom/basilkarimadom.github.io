@@ -23,6 +23,8 @@
           {% if page.url contains '/team' %}{% assign current = true %}{% endif %}
         {% elsif item.url == '/gallery/' or item.url == '/gallery' %}
           {% if page.url contains '/gallery' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/contacts/' or item.url == '/contacts' %}
+          {% if page.url contains '/contacts' %}{% assign current = true %}{% endif %}
         {% elsif item.url == '/#home' and page.url == '/' %}
           {% assign current = true %}
         {% endif %}

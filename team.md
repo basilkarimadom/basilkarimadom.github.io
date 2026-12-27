@@ -23,7 +23,7 @@ subtitle: >-
     and solid-state NMR.
   </p>
   <div class="coming-soon-card__actions">
-    <a class="btn btn--primary" href="{{ '/#contacts' | relative_url }}">Get in Touch <i class="bi bi-arrow-right"></i></a>
+    <a class="btn btn--primary" href="{{ '/contacts/' | relative_url }}">Get in Touch <i class="bi bi-arrow-right"></i></a>
     <a class="btn btn--ghost" href="{{ '/research/' | relative_url }}">Explore Research</a>
   </div>
 </div>

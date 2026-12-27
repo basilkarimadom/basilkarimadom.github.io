@@ -9,11 +9,8 @@ header:
     and electronic structure using first-principles density functional theory (DFT).
     My work spans catalytic processes at aqueous–metal interfaces, radical chemistry,
     surface acidity, and relativistic effects in solid-state NMR spectroscopy.
-  primary_action:
-    label: "Explore Publications"
-    url: "/publications/"
-  secondary_action:
-    label: "Profile & Journey"
+  action:
+    label: "Profile"
     url: "/about"
 
 sections:
@@ -28,8 +25,8 @@ sections:
     eyebrow: "Selected Work"
     title: "Highlighted Publications"
     subtitle: >-
-      Recent peer-reviewed studies spanning Applied Surface Science, ACS Omega,
-      The Journal of Physical Chemistry C, ChemPhysChem, and PCCP.
+      Recent and foundational peer-reviewed studies spanning Applied Surface Science,
+      ChemPhysChem, and Physical Chemistry Chemical Physics.
     projects:
       - title: "Applied Surface Science"
         journal: "Applied Surface Science"
@@ -44,20 +41,6 @@ sections:
         text: "Reactions of adsorbed hydrogen peroxide on Ag, Au and Pt noble-metal surfaces"
         icon: "1.jpg"
         url: "https://doi.org/10.1016/j.apsusc.2025.164689"
-        new_window: true
-      - title: "The Journal of Physical Chemistry C"
-        journal: "J. Phys. Chem. C"
-        year: "2024"
-        text: "First-Principles Investigation of Surface pKa and the Behavior of Acids at Aqueous–Metal Interfaces"
-        icon: "3.jpg"
-        url: "https://doi.org/10.1021/acs.jpcc.4c06554"
-        new_window: true
-      - title: "Physical Chemistry Chemical Physics"
-        journal: "PCCP"
-        year: "2024"
-        text: "Hydrogen adsorption on various transition metal (111) surfaces in water: a DFT forecast"
-        icon: "6.jpg"
-        url: "https://doi.org/10.1039/D3CP05884K"
         new_window: true
       - title: "ChemPhysChem"
         journal: "ChemPhysChem · Front Cover"
@@ -105,11 +88,4 @@ sections:
         text: "First paper as <strong>corresponding author</strong> accepted in <strong>Applied Surface Science</strong> on H₂O₂ reactions at noble-metal surfaces (Ag, Au, Pt), alongside a <strong>PCCP</strong> Communication on radical charge transfer."
         url: "https://doi.org/10.1016/j.apsusc.2025.164689"
         link_label: "Read paper"
-
-  - type: contact.html
-    section_id: contacts
-    title: "Let's Get in Touch"
-    text: >-
-      Interested in discussing computational surface chemistry, catalysis, solid-state NMR,
-      or potential research collaborations? Feel free to reach out using the masked email addresses below.
 ---
