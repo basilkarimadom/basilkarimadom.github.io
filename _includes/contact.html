@@ -1,19 +1,57 @@
-<section id="{{ section.section_id }}" class="page-section {{ section.background_style }}">
-  <div class="container px-4 px-lg-5">
-    <div class="row gx-4 gx-lg-5 justify-content-center">
-      <div class="col-lg-8 col-xl-6 text-center">
-        <h2 class="mt-0">{{ section.title }}</h2>
-        <hr class="divider border border-primary border-2">
-      <p class="text-muted mb-5">{{ section.text }}</p>
-    </div>
-    </div>
-    <div class="row gx-4 gx-lg-5 justify-content-center mb-5">
-      {% for action in section.actions %}
-      <div class="col ml-auto text-center">
-        <i class="fs-1 {{ action.icon }} mb-3 text-muted"></i>
-        <a class="d-block" href="{{ action.url }}">{{ action.title }}</a>
+<section class="section" id="{{ section.section_id | default: 'contacts' }}">
+  <div class="container">
+    <div class="contact-page-grid">
+      <div class="contact-page-intro">
+        <div class="eyebrow">Direct Inquiries</div>
+        <h2 class="section-title">{{ section.title }}</h2>
+        <p class="section-desc">{{ section.text }}</p>
+
+        <div class="contact-page-actions">
+          <button class="btn btn--primary" type="button" data-email-open data-eu="basil.raju" data-ed="ceitec.muni" data-et="cz">
+            <i class="bi bi-envelope"></i> Compose Email
+          </button>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/basilkarimadom/" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin"></i> LinkedIn
+          </a>
+          <a class="btn btn--ghost" href="https://x.com/Basilkarimadom" target="_blank" rel="noopener">
+            <i class="bi bi-twitter-x"></i> X
+          </a>
+        </div>
       </div>
-      {% endfor %}
+
+      <div class="contact-page-card">
+        <div class="contact-detail contact-detail--light">
+          <div class="contact-detail__label contact-detail__label--light">Institutional Email</div>
+          <div class="contact-detail__value contact-detail__value--light">
+            <span class="masked-email">basil.raju [at] ceitec.muni [dot] cz</span>
+            <button class="copy-btn copy-btn--light" type="button" data-email-copy data-eu="basil.raju" data-ed="ceitec.muni" data-et="cz" data-copy-label="Institutional email copied">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-detail contact-detail--light">
+          <div class="contact-detail__label contact-detail__label--light">Personal Email</div>
+          <div class="contact-detail__value contact-detail__value--light">
+            <span class="masked-email">basilkarimadom [at] gmail [dot] com</span>
+            <button class="copy-btn copy-btn--light" type="button" data-email-copy data-eu="basilkarimadom" data-ed="gmail" data-et="com" data-copy-label="Personal email copied">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-detail contact-detail--light">
+          <div class="contact-detail__label contact-detail__label--light">Affiliation &amp; Address</div>
+          <div class="contact-detail__value contact-detail__value--light" style="display: block; line-height: 1.6;">
+            CEITEC — Masaryk University<br />
+            Radek Marek Research Group<br />
+            Kamenice 753/5, 625 00 Brno, Czech Republic
+          </div>
+        </div>
+
+        <div class="contact-detail contact-detail--light">
+          <div class="contact-detail__label contact-detail__label--light">ORCID</div>
+          <div class="contact-detail__value contact-detail__value--light">
+            <a href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener" style="color: var(--accent);">0000-0002-1674-7796</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>

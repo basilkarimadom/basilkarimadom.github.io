@@ -1,0 +1,92 @@
+- id: "ssnmr"
+  index: "01"
+  icon: "bi-magnet"
+  title: "Solid-State NMR & Relativistic Electronic Structure"
+  tagline: "Modeling spin–orbit effects and NMR observables in paramagnetic and heavy-atom systems."
+  summary: >-
+    My current postdoctoral research in the Radek Marek Research Group at CEITEC focuses on
+    first-principles quantum-chemical investigations of relativistic spin–orbit effects and
+    solid-state NMR (ssNMR) spectroscopy. By connecting electronic structure theory with
+    experimental magnetic resonance observables—particularly in paramagnetic molecules and
+    advanced materials—this work aims to reveal how bonding, electron delocalization, and
+    relativistic perturbations govern molecular structure and NMR chemical shifts.
+  note: "Ongoing work supported through Czech Science Foundation (GAČR) projects GA24-10760S and GA24-10199S."
+  publications: []
+
+- id: "surface-pka"
+  index: "02"
+  icon: "bi-layers"
+  title: "Interfacial Surface pKa & Method Development"
+  tagline: "First-principles frameworks for charged adsorbates and surface acidity at metal–water interfaces."
+  summary: >-
+    Accurate modeling of charged adsorbates on periodic metallic slabs remains a central
+    challenge in computational electrochemistry and surface science. We develop and apply
+    first-principles DFT methodologies referencing electronic energies to the metal work function
+    to compute adsorption energies and surface pKa values of interfacial acids without spurious
+    periodic-cell artifacts. These frameworks provide molecular-level insight into proton-transfer
+    equilibria and pH-dependent reactivity at solid–liquid interfaces.
+  publications:
+    - title: "First-Principles Investigation of Surface pKa and the Behavior of Acids at Aqueous–Metal Interfaces"
+      journal: "J. Phys. Chem. C"
+      year: 2024
+      url: "https://doi.org/10.1021/acs.jpcc.4c06554"
+    - title: "Calculating the adsorption energy of a charged adsorbent in a periodic metallic system – the case of BH4− hydrolysis on the Ag(111) surface"
+      journal: "Phys. Chem. Chem. Phys."
+      year: 2021
+      url: "https://doi.org/10.1039/D1CP03895H"
+    - title: "Redox potentials of radicals on metal–water interfaces; diffusion-controlled processes in water are sometimes endergonic on metal surfaces"
+      journal: "Applied Surface Science"
+      year: 2026
+      url: "https://doi.org/10.1016/j.apsusc.2026.166736"
+
+- id: "catalytic-hydrolysis"
+  index: "03"
+  icon: "bi-diagram-3"
+  title: "Catalytic Hydrolysis & Surface Reactivity"
+  tagline: "Mechanistic DFT studies of hydrogen evolution, borohydride hydrolysis, and dehalogenation."
+  summary: >-
+    Using periodic density functional theory, we map complete reaction pathways on noble and
+    transition-metal (111) facets in aqueous environments. Our studies compare homogeneous and
+    heterogeneous borohydride hydrolysis on Ag and Au catalysts, forecast hydrogen adsorption
+    trends across transition-metal surfaces in water, and dissect carbon–halogen bond cleavage
+    mechanisms—clarifying why subtle differences in surface electronics yield distinct catalytic
+    activities and selectivities.
+  publications:
+    - title: "Hydrogen adsorption on various transition metal (111) surfaces in water: a DFT forecast"
+      journal: "Phys. Chem. Chem. Phys."
+      year: 2024
+      url: "https://doi.org/10.1039/D3CP05884K"
+    - title: "On the mechanism of dehalogenation of methyl halides (Br and Cl) on Ag(111) and Au(111) surfaces: A DFT study"
+      journal: "Applied Surface Science"
+      year: 2023
+      url: "https://doi.org/10.1016/j.apsusc.2022.156059"
+    - title: "DFT Study of the BH4− Hydrolysis on Au(111) Surface"
+      journal: "ChemPhysChem (Front Cover)"
+      year: 2022
+      url: "https://doi.org/10.1002/cphc.202200069"
+
+- id: "radical-chemistry"
+  index: "04"
+  icon: "bi-moisture"
+  title: "Fenton & Radical Chemistry at Interfaces"
+  tagline: "Hydrogen peroxide activation, high-valent intermediates, and radical redox potentials."
+  summary: >-
+    Short-lived radicals and reactive oxygen species drive key processes in environmental
+    remediation, nanoparticle synthesis, and redox catalysis. Our work investigates H₂O₂
+    dissociation and activation on Ag, Au, and Pt surfaces, the aqueous structure of high-valent
+    iron-oxo species (Fe(IV)=O), charge transfer from organic radicals to suspended metal
+    nanoparticles, and how adsorption reshapes radical redox potentials—sometimes turning
+    diffusion-controlled aqueous reactions endergonic on metal surfaces.
+  publications:
+    - title: "From H₂O₂ to OH•: A First-Principles Investigation of the Heterogeneous Fenton-Like Reaction"
+      journal: "ACS Omega"
+      year: 2026
+      url: "https://doi.org/10.1021/acsomega.6c05647"
+    - title: "Reactions of adsorbed hydrogen peroxide on Ag, Au and Pt noble-metal surfaces"
+      journal: "Applied Surface Science"
+      year: 2026
+      url: "https://doi.org/10.1016/j.apsusc.2025.164689"
+    - title: "On The Nature of FeIV=Oaq in Aqueous Media: A DFT analysis"
+      journal: "ChemPhysChem"
+      year: 2023
+      url: "https://doi.org/10.1002/cphc.202300508"

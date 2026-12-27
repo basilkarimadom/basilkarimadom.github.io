@@ -1,0 +1,41 @@
+# Recent Milestones & News (shown on homepage: latest 4 items + "More on X" button)
+# - Items with `source: manual` are always preserved by scripts/sync_orcid.py
+# - New peer-reviewed papers from ORCID (0000-0002-1674-7796) are added automatically with `source: orcid`
+
+- date: "Aug 2026"
+  tag: "Publication"
+  source: "orcid"
+  doi: "10.1016/j.apsusc.2026.166736"
+  text: "New article published in <strong>Applied Surface Science</strong> on redox potentials of radicals at metal–water interfaces, showing when diffusion-controlled processes become endergonic on metal surfaces."
+  url: "https://doi.org/10.1016/j.apsusc.2026.166736"
+  link_label: "Read paper"
+
+- date: "Jul 2026"
+  tag: "Publication"
+  source: "orcid"
+  doi: "10.1021/acsomega.6c05647"
+  text: "Published <em>From H₂O₂ to OH•: A First-Principles Investigation of the Heterogeneous Fenton-Like Reaction</em> in <strong>ACS Omega</strong>."
+  url: "https://doi.org/10.1021/acsomega.6c05647"
+  link_label: "Read paper"
+
+- date: "May 2026"
+  tag: "Appointment"
+  source: "manual"
+  text: "Joined the <strong>Radek Marek Research Group</strong> at <strong>CEITEC, Masaryk University</strong> (Brno, Czech Republic) as a Postdoctoral Researcher."
+  url: "https://www.muni.cz/en/people/257451-basil-raju"
+  link_label: "MUNI profile"
+
+- date: "2025–2026"
+  tag: "Editorial"
+  source: "manual"
+  text: "Guest Editing a Special Issue in <strong>Molecules (MDPI)</strong> on <em>Computational Chemistry in Catalysis &amp; Surface Chemistry</em> alongside Prof. Haya Kornweitz."
+  url: "https://x.com/Basilkarimadom/status/1983136465732169798?s=20"
+  link_label: "View on X"
+
+- date: "2025"
+  tag: "Publication"
+  source: "manual"
+  doi: "10.1016/j.apsusc.2025.164689"
+  text: "First paper as <strong>corresponding author</strong> accepted in <strong>Applied Surface Science</strong> on H₂O₂ reactions at noble-metal surfaces (Ag, Au, Pt), alongside a <strong>PCCP</strong> Communication on radical charge transfer."
+  url: "https://doi.org/10.1016/j.apsusc.2025.164689"
+  link_label: "Read paper"

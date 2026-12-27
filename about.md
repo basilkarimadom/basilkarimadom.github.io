@@ -4,73 +4,75 @@ title: Profile
 
 sections:
   - type: profile_intro.html
-    background_style: bg-dark
     image: /assets/img/basil.jpg
     text: |
-      Born in Kerala, India, in 1997, Basil Raju Karimadom is a computational chemist
-      working in the field of theoretical and surface chemistry. He is currently a
-      postdoctoral researcher at Ben-Gurion University of the Negev, Israel.
+      Born in Kerala, India, in 1997, **Basil Raju Karimadom** is a computational chemist
+      working at the intersection of theoretical chemistry, surface science, and catalysis.
+      Since May 2026, he has been a Postdoctoral Researcher in the **Radek Marek Research Group**
+      at **CEITEC — Central European Institute of Technology, Masaryk University** in Brno,
+      Czech Republic.
 
-      Basil completed his Bachelor’s degree in Chemistry in 2017 from Sacred Heart
-      College, Kochi, affiliated with Mahatma Gandhi University, Kerala, and earned
-      his Master’s degree in Pharmaceutical Chemistry from the same institution in 2019.
-      During his master’s studies, he gained additional research experience as
-      a project student at the Indian Institute of Technology Kharagpur, where he was
-      exposed to advanced research methodologies and academic environments.
+      He earned his Bachelor's degree in Chemistry (2017) and Master's degree in Pharmaceutical
+      Chemistry (2019) from **Sacred Heart College, Kochi** (affiliated with Mahatma Gandhi
+      University, Kerala). During his master's studies, he also completed research training as
+      a project student at the **Indian Institute of Technology Kharagpur**.
 
-      In 2020, Basil joined the research group of Prof. Haya Kornweitz to pursue his
-      doctoral studies, completing his PhD in 2024. His doctoral research focused on
-      computational investigations of surface reactions using first-principles
-      density functional theory, with particular emphasis on reaction mechanisms and
-      interfacial chemistry on metal surfaces.
+      In 2020, Basil joined the group of **Prof. Haya Kornweitz** at **Ariel University**,
+      completing his Ph.D. in Chemical Science in January 2024. His doctoral work focused on
+      first-principles density functional theory (DFT) investigations of reaction mechanisms
+      on metal surfaces, including borohydride hydrolysis, dehalogenation, and the modeling of
+      charged adsorbates in periodic metallic systems.
 
-      Following the completion of his PhD, Basil joined Ben-Gurion University of the
-      Negev in 2024 as a postdoctoral researcher in the group of Prof. Dan Meyerstein.
-      His current research continues to explore fundamental aspects of surface
-      reactivity and catalytic processes, with the broader goal of developing
-      mechanistic understanding and theoretical frameworks relevant to heterogeneous
-      catalysis and metal–water interfaces.
+      From 2024 to 2026, he was a Postdoctoral Researcher with **Prof. Dan Meyerstein** at
+      **Ben-Gurion University of the Negev** (Beersheba, Israel), investigating surface pKa,
+      Fenton-like chemistry, hydrogen peroxide reactions, and radical redox potentials at
+      aqueous–metal interfaces. At CEITEC, his research now expands into projects supported
+      by the Czech Science Foundation (GAČR) on relativistic spin–orbit effects and solid-state
+      NMR spectroscopy of paramagnetic systems.
 
   - type: timeline.html
-    background_style: bg-primary
     section_id: journey
+    title: "Academic Journey"
     actions:
-      - title: "BSc. Chemistry"
-        institute: "Sacred Heart College, Kochi, IN"
-        year: "2014–17"
-        logo: "/assets/img/logos/SHC_logo.png"
-
-      - title: "MSc. Pharmaceutical Chemistry"
-        institute: "Sacred Heart College, Kochi, IN"
-        year: "2017–19"
-        logo: "/assets/img/logos/SHC_logo.png"
-
-      - title: "PhD"
-        institute: "Ariel University"
-        year: "2020–24"
-        logo: "/assets/img/logos/ariel_logo.png"
-
-      - title: "Postdoc"
-        institute: "Ben-Gurion University of the Negev"
-        year: "2024–26"
+      - title: "Postdoctoral Researcher"
+        institute: "CEITEC · Masaryk University, Brno, Czech Republic"
+        detail: "Radek Marek Research Group · Relativistic effects & NMR spectroscopy"
+        year: "May 2026 – Present"
+        logo: "/assets/img/logos/ceitec_logo.png"
+      - title: "Postdoctoral Researcher"
+        institute: "Ben-Gurion University of the Negev, Beersheba, Israel"
+        detail: "Group of Prof. Dan Meyerstein · Metal–water interfaces & radical chemistry"
+        year: "Feb 2024 – Apr 2026"
         logo: "/assets/img/logos/bgu_logo.png"
+      - title: "Ph.D. in Chemical Science"
+        institute: "Ariel University, Israel"
+        detail: "Group of Prof. Haya Kornweitz · DFT studies of surface catalysis"
+        year: "2020 – Jan 2024"
+        logo: "/assets/img/logos/ariel_logo.png"
+      - title: "M.Sc. in Pharmaceutical Chemistry"
+        institute: "Sacred Heart College, Kochi, India"
+        detail: "Mahatma Gandhi University · Project student at IIT Kharagpur"
+        year: "2017 – 2019"
+        logo: "/assets/img/logos/SHC_logo.png"
+      - title: "B.Sc. in Chemistry"
+        institute: "Sacred Heart College, Kochi, India"
+        detail: "Mahatma Gandhi University"
+        year: "2014 – 2017"
+        logo: "/assets/img/logos/SHC_logo.png"
 
-  - type: profile_links.html
-    background_style: bg-dark
+  - type: projects.html
+    section_id: projects
+    title: "Associated Funded Projects"
+    subtitle: "Listed on Masaryk University (CEITEC) institutional profile."
     items:
-      - name: X
-        icon: bi bi-twitter
-        url: "https://x.com/Basilkarimadom"
-
-      - name: LinkedIn
-        icon: bi bi-linkedin
-        url: "https://linkedin.com/in/basilkarimadom"
-
-      - name: ORCID
-        icon: ai ai-orcid
-        url: "https://orcid.org/0000-0002-1674-7796"
-
-      - name: Web of Science
-        icon: ai ai-researcherid
-        url: "https://www.webofscience.com/wos/author/record/JTU-5476-2023"
+      - code: "GA24-10760S"
+        period: "Jan 2024 – Dec 2026"
+        title: "Relativistic Spin-Orbit Effects in Molecular Structure and NMR Spectroscopy"
+        pi: "prof. RNDr. Radek Marek, Ph.D."
+        funder: "Czech Science Foundation (GAČR) · Standard Projects"
+      - code: "GA24-10199S"
+        period: "Jan 2024 – Dec 2026"
+        title: "Development of Solid-State NMR Spectroscopy for Paramagnetic Systems: From Molecules to Advanced Materials"
+        pi: "prof. RNDr. Radek Marek, Ph.D."
+        funder: "Czech Science Foundation (GAČR) · Standard Projects"
 ---

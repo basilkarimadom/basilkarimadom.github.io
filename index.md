@@ -1,117 +1,67 @@
 ---
 layout: home
+title: Home
 header:
-  title: "Basil Raju Karimadom"
-  subtitle: "Postdoctoral Researcher · Ben-Gurion University of the Negev"
-  text: >
-    I am a computational chemist studying reaction mechanisms of surface reactions
-    using first-principles density functional theory (DFT).
-    My research focuses on catalytic processes and surface reactivity at metal interfaces.
+  eyebrow: "Postdoctoral Researcher · CEITEC, Masaryk University"
+  subtitle: "Radek Marek Research Group · Brno, Czech Republic"
+  text: >-
+    I am a computational chemist investigating reaction mechanisms, surface reactivity,
+    and electronic structure using first-principles density functional theory (DFT).
+    My work spans catalytic processes at aqueous–metal interfaces, radical chemistry,
+    surface acidity, and relativistic effects in solid-state NMR spectroscopy.
   action:
     label: "Profile"
-    url: "/About"
-
+    url: "/about"
 
 sections:
   - type: research.html
-    section_id: Research
-    title: Research Topics
-    services:
-      - title: Computational Method Development
-        text: Development of first-principles computational frameworks for modeling charged adsorbates and surface acidity on periodic metal surfaces.
-        icon: bi-bug
-      - title: Hydrolysis Reaction Mechanisms
-        text: Density Functional Theory studies of hydrolysis reactions on Au(111) and Ag(111) surfaces with insights into catalytic pathways.
-        icon: bi-h-circle
-      - title: Fenton & Radical Surface Chemistry
-        text: Computational investigation of Fenton-like reactions and radical interactions at metal–water interfaces relevant to environmental catalysis.
-        icon:  bi-tree
-      - title: Surface pKa of Adsorbates
-        text: First-principles determination of surface pKa for adsorbates on metal surfaces, providing molecular-level insight into proton transfer and surface acidity at solid–liquid interfaces.
-        icon: bi-hourglass-split
-    actions:
-      - title: View Research →
-        url: "/publications"
-        class: btn-light
+    section_id: research
+    eyebrow: "Focus Areas"
+    title: "Research Interests"
+    subtitle: "Select any topic to read the full overview and affiliated publications."
 
   - type: portfolio.html
+    section_id: selected-work
+    eyebrow: "Selected Work"
+    title: "Highlighted Publications"
+    subtitle: >-
+      Recent and foundational peer-reviewed studies spanning Applied Surface Science,
+      ChemPhysChem, and Physical Chemistry Chemical Physics.
     projects:
-      - title: Applied Surface Science
-        text: Reactions of adsorbed hydrogen peroxide on Ag, Au and Pt noble-metal surfaces
-        icon: 1.jpg
+      - title: "Applied Surface Science"
+        journal: "Applied Surface Science"
+        year: "2026"
+        text: "Redox potentials of radicals on metal–water interfaces; diffusion-controlled processes in water are sometimes endergonic on metal surfaces"
+        icon: "5.jpg"
+        url: "https://doi.org/10.1016/j.apsusc.2026.166736"
+        new_window: true
+      - title: "Applied Surface Science"
+        journal: "Applied Surface Science"
+        year: "2026"
+        text: "Reactions of adsorbed hydrogen peroxide on Ag, Au and Pt noble-metal surfaces"
+        icon: "1.jpg"
         url: "https://doi.org/10.1016/j.apsusc.2025.164689"
         new_window: true
-      - title: Physical Chemistry Chemical Physics
-        text: Calculating the adsorption energy of a charged adsorbent in a periodic metallic system–the case of BH 4− hydrolysis on the Ag (111) surface
-        icon: 2.jpg
-        url: "https://doi.org/10.1039/D1CP03895H"
-        new_window: true
-      - title: The Journal of Physical Chemistry C
-        text: First-Principles Investigation of Surface pKa and the Behavior of Acids at Aqueous–Metal Interfaces
-        icon: 3.jpg
-        url: "https://doi.org/10.1021/acs.jpcc.4c06554"
-        new_window: true
-      - title: ChemPhysChem
-        text: DFT Study of the BH4− Hydrolysis on Au(111) Surface
-        icon: 4.jpg
+      - title: "ChemPhysChem"
+        journal: "ChemPhysChem · Front Cover"
+        year: "2022"
+        text: "DFT Study of the BH4− Hydrolysis on Au(111) Surface"
+        icon: "4.jpg"
         url: "https://doi.org/10.1002/cphc.202200069"
         new_window: true
-      - title: Under Review
-        text: Redox Potentials of Radicals on Metal–Water Interfaces; Diffusion-Controlled Processes in Water are Sometimes Endergonic on Metal Surfaces
-        icon: 5.jpg
-        url: "#"
-        new_window: true
-      - title: Physical Chemistry Chemical Physics
-        text: "Hydrogen adsorption on various transition metal (111) surfaces in water: a DFT forecast"
-        icon: 6.jpg
-        url: "https://doi.org/10.1039/D3CP05884K"
+      - title: "Physical Chemistry Chemical Physics"
+        journal: "PCCP"
+        year: "2021"
+        text: "Calculating the adsorption energy of a charged adsorbent in a periodic metallic system – the case of BH4− hydrolysis on the Ag(111) surface"
+        icon: "2.jpg"
+        url: "https://doi.org/10.1039/D1CP03895H"
         new_window: true
 
   - type: social.html
     section_id: social
-    title: Latest updates
-    handle: Basilkarimadom
-    posts:
-      - author: "@Basilkarimadom"
-        text: |
-          Exciting news!
-          Prof. Haya Kornweitz & I are Guest Editing a Special Issue in
-          Molecules (MDPI) on Computational Chemistry in Catalysis & Surface Chemistry.
-          Research and review submissions are invited. #CompChem #DFT #Catalysis
-        url: "https://x.com/Basilkarimadom/status/1983136465732169798?s=20"
-      - author: "@Basilkarimadom"
-        text: |
-          Thrilled to share my first paper as a corresponding author in Applied Surface Science!
-          We studied how H₂O₂ interacts and reacts on noble metal surfaces,
-          offering fresh insights into catalytic processes
-          at noble metal–water interfaces.
-        url: "https://x.com/Basilkarimadom/status/1970417390447140938?s=20"
-      - author: "@Basilkarimadom"
-        text: |
-          Our recent Communication has been published in PCCP.
-          We investigate the role of radicals in the formation of charged nanoparticles
-          using computational studies, providing new mechanistic insights
-          into surface reactions on metal nanoparticles. #PCCP
-        url: "https://x.com/Basilkarimadom/status/1967601293629018128?s=20"
-
-  - type: contact.html
-    section_id: contacts
-    title: Let's Get In Touch!
-    text: >-
-      Interested in discussing research ideas or potential collaborations?
-      Feel free to reach out via email, and I will get back to you as soon as possible.
-    actions:
-      - title: E-Mail
-        icon: bi-envelope-fill
-        url: mailto:basilkarimadom@gmail.com
-        new_window: true
-      - title: X
-        icon: bi-twitter
-        url: "https://x.com/Basilkarimadom"
-        new_window: true
-      - title: LinkedIn
-        icon: bi-linkedin
-        url: "https://www.linkedin.com/in/basilkarimadom/"
-        new_window: true
-
+    eyebrow: "Latest Updates"
+    title: "Recent Milestones & News"
+    subtitle: "Latest 4 updates — publications sync automatically from ORCID every week."
+    handle: "Basilkarimadom"
+    limit: 4
 ---

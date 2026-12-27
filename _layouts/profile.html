@@ -2,17 +2,26 @@
 layout: base
 ---
 
-<!-- Simple header (like Gallery style: title + divider) -->
-<header class="page-section bg-dark profile-header">
-  <div class="container px-4 px-lg-5">
-    <div class="row justify-content-center text-center">
-      <div class="col-lg-8">
-        <h1 class="text-white font-weight-bold">{{ page.title }}</h1>
-        <hr class="divider" />
-      </div>
-    </div>
+<header class="page-hero">
+  <div class="page-hero__glow" aria-hidden="true"></div>
+  <div class="container page-hero__inner">
+    <div class="eyebrow eyebrow--light">Academic Biography</div>
+    <h1 class="page-hero__title">{{ page.title }}</h1>
+    {% if page.subtitle %}
+      <p class="page-hero__subtitle">{{ page.subtitle }}</p>
+    {% endif %}
   </div>
 </header>
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span class="breadcrumb__sep">/</span>
+      <span>{{ page.title }}</span>
+    </nav>
+  </div>
+</div>
 
 {% for section in page.sections %}
   {% include {{ section.type }} section=section site=site page=page %}

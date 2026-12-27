@@ -1,15 +1,37 @@
-<nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
-    <div class="container px-4 px-lg-5">
-        <a class="navbar-brand" href="#page-top">{{ site.title }}</a>
-        <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                {% for item in site.data.menus.header  %}
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-                </li>
-                {% endfor %}
-            </ul>
-        </div>
-    </div>
+{% assign is_dark_hero = true %}
+<nav class="site-nav{% if is_dark_hero %} site-nav--dark{% endif %}" id="mainNav" aria-label="Primary navigation">
+  <div class="container nav-inner">
+    <a class="nav-brand" href="{{ '/' | relative_url }}">
+      <span class="nav-brand__mark" aria-hidden="true">BK</span>
+      <span>{{ site.title }}</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      {% for item in site.data.menus.header %}
+        {% assign current = false %}
+        {% if item.url == '/about/' or item.url == '/about' %}
+          {% if page.url contains '/about' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/research/' or item.url == '/research' %}
+          {% if page.url contains '/research' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/publications/' or item.url == '/publications' %}
+          {% if page.url contains '/publications' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/team/' or item.url == '/team' %}
+          {% if page.url contains '/team' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/gallery/' or item.url == '/gallery' %}
+          {% if page.url contains '/gallery' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/contacts/' or item.url == '/contacts' %}
+          {% if page.url contains '/contacts' %}{% assign current = true %}{% endif %}
+        {% elsif item.url == '/#home' and page.url == '/' %}
+          {% assign current = true %}
+        {% endif %}
+        <li>
+          <a class="nav-link{% if current %} is-active{% endif %}" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
 </nav>
