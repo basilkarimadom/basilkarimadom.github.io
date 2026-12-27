@@ -6,7 +6,7 @@ sections:
   - type: profile_intro.html
     image: /assets/img/basil.jpg
     text: |
-      Born in Kerala, India, in 1997, **Basil Raju Karimadom** is a computational chemist
+      Born in Kerala, India, **Basil Raju Karimadom** is a computational chemist
       working at the intersection of theoretical chemistry, surface science, and catalysis.
       Since May 2026, he has been a Postdoctoral Researcher in the **Radek Marek Research Group**
       at **CEITEC — Central European Institute of Technology, Masaryk University** in Brno,
