@@ -1963,6 +1963,15 @@ p {
     color: var(--ink);
   }
 
+  .nav-link:hover,
+  .nav-link:focus-visible,
+  .nav-link.is-active,
+  .site-nav--dark .nav-link:hover,
+  .site-nav--dark .nav-link:focus-visible,
+  .site-nav--dark .nav-link.is-active {
+    color: var(--accent);
+  }
+
   .research-grid,
   .grants-grid {
     grid-template-columns: 1fr;
