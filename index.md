@@ -7,8 +7,8 @@ header:
   text: >-
     I am a computational chemist investigating reaction mechanisms, surface reactivity,
     and electronic structure using first-principles density functional theory (DFT).
-    My work explores catalytic processes at aqueous–metal interfaces, radical chemistry,
-    surface acidity, and relativistic effects in molecular systems.
+    My work spans catalytic processes at aqueous–metal interfaces, radical chemistry,
+    surface acidity, and relativistic effects in solid-state NMR spectroscopy.
   primary_action:
     label: "Explore Publications"
     url: "/publications/"
@@ -20,33 +20,8 @@ sections:
   - type: research.html
     section_id: research
     eyebrow: "Focus Areas"
-    title: "Research Topics"
-    subtitle: >-
-      Bridging fundamental quantum chemistry with real-world interfacial catalysis,
-      surface acidity, and molecular spectroscopy.
-    cta_label: "Full publication list"
-    cta_url: "/publications/"
-    services:
-      - title: "Computational Method Development"
-        text: >-
-          Developing first-principles frameworks for modeling charged adsorbates,
-          work-function-referenced energetics, and interfacial acidity on periodic metal surfaces.
-        icon: "bi-cpu"
-      - title: "Hydrolysis & Catalytic Mechanisms"
-        text: >-
-          Density functional theory studies of borohydride hydrolysis, dehalogenation,
-          and hydrogen evolution pathways across Ag(111), Au(111), and transition-metal interfaces.
-        icon: "bi-diagram-3"
-      - title: "Fenton & Radical Surface Chemistry"
-        text: >-
-          Mechanistic investigation of H₂O₂ activation, hydroxyl-radical formation,
-          and radical redox potentials at metal–water interfaces for environmental catalysis.
-        icon: "bi-moisture"
-      - title: "Surface pKa & Electronic Structure"
-        text: >-
-          First-principles prediction of adsorbate pKa values and proton-transfer equilibria
-          at solid–liquid interfaces, alongside current work on relativistic effects in NMR spectroscopy.
-        icon: "bi-layers"
+    title: "Research Interests"
+    subtitle: "Select any topic to read the full overview and affiliated publications."
 
   - type: portfolio.html
     section_id: selected-work
@@ -131,35 +106,10 @@ sections:
         url: "https://doi.org/10.1016/j.apsusc.2025.164689"
         link_label: "Read paper"
 
-  - type: members.html
-    section_id: members
-    eyebrow: "Team & Collaborators"
-    title: "Research Group & Network"
-    subtitle: >-
-      Currently working within the Radek Marek Research Group at CEITEC, building on
-      long-standing collaborations across computational chemistry and experimental catalysis.
-    members:
-      - initials: "RM"
-        role: "Current PI · Postdoc Host"
-        name: "Prof. Radek Marek"
-        affiliation: "CEITEC, Masaryk University, Brno, Czech Republic"
-      - initials: "DM"
-        role: "Postdoctoral Mentor"
-        name: "Prof. Dan Meyerstein"
-        affiliation: "Ben-Gurion University of the Negev & Ariel University, Israel"
-      - initials: "HK"
-        role: "Doctoral Advisor"
-        name: "Prof. Haya Kornweitz"
-        affiliation: "Ariel University, Israel"
-      - initials: "AM"
-        role: "Collaborator"
-        name: "Dr. Amir Mizrahi"
-        affiliation: "Ben-Gurion University of the Negev / NRCN, Israel"
-
   - type: contact.html
     section_id: contacts
     title: "Let's Get in Touch"
     text: >-
-      Interested in discussing computational surface chemistry, catalysis, relativistic NMR,
-      or potential research collaborations? Feel free to reach out directly by email.
+      Interested in discussing computational surface chemistry, catalysis, solid-state NMR,
+      or potential research collaborations? Feel free to reach out using the masked email addresses below.
 ---

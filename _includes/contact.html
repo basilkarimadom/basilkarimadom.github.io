@@ -7,9 +7,9 @@
         <p class="contact-lead">{{ section.text }}</p>
 
         <div class="contact-actions">
-          <a class="btn btn--light" href="mailto:basil.raju@ceitec.muni.cz">
-            <i class="bi bi-envelope"></i> Email CEITEC
-          </a>
+          <button class="btn btn--light" type="button" data-email-open data-eu="basil.raju" data-ed="ceitec.muni" data-et="cz">
+            <i class="bi bi-envelope"></i> Compose Email
+          </button>
           <a class="btn btn--ghost-light" href="https://www.linkedin.com/in/basilkarimadom/" target="_blank" rel="noopener">
             <i class="bi bi-linkedin"></i> LinkedIn
           </a>
@@ -23,16 +23,16 @@
         <div class="contact-detail">
           <div class="contact-detail__label">Institutional Email</div>
           <div class="contact-detail__value">
-            <a href="mailto:basil.raju@ceitec.muni.cz">basil.raju@ceitec.muni.cz</a>
-            <button class="copy-btn" type="button" data-copy="basil.raju@ceitec.muni.cz" data-copy-label="Institutional email copied">Copy</button>
+            <span class="masked-email">basil.raju [at] ceitec.muni [dot] cz</span>
+            <button class="copy-btn" type="button" data-email-copy data-eu="basil.raju" data-ed="ceitec.muni" data-et="cz" data-copy-label="Institutional email copied">Copy</button>
           </div>
         </div>
 
         <div class="contact-detail">
           <div class="contact-detail__label">Personal Email</div>
           <div class="contact-detail__value">
-            <a href="mailto:basilkarimadom@gmail.com">basilkarimadom@gmail.com</a>
-            <button class="copy-btn" type="button" data-copy="basilkarimadom@gmail.com" data-copy-label="Personal email copied">Copy</button>
+            <span class="masked-email">basilkarimadom [at] gmail [dot] com</span>
+            <button class="copy-btn" type="button" data-email-copy data-eu="basilkarimadom" data-ed="gmail" data-et="com" data-copy-label="Personal email copied">Copy</button>
           </div>
         </div>
 

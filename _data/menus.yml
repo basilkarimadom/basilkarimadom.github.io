@@ -1,15 +1,15 @@
-# Primary navigation menu (structure preserved)
+# Primary navigation menu (7-item structure preserved; Research & Team now dedicated pages)
 header:
   - title: Home
     url: /#home
   - title: Profile
     url: /about
   - title: Research
-    url: /#research
+    url: /research/
   - title: Publications
     url: /publications/
   - title: Team
-    url: /#members
+    url: /team/
   - title: Gallery
     url: /gallery
   - title: Contacts

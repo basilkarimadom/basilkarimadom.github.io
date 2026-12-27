@@ -83,6 +83,40 @@
     });
   });
 
+  // 3b. Anti-scraping email reconstruction (no raw email/mailto in HTML source)
+  function buildAddr(el) {
+    var u = el.getAttribute("data-eu") || "";
+    var d = el.getAttribute("data-ed") || "";
+    var t = el.getAttribute("data-et") || "";
+    return u && d && t ? u + "@" + d + "." + t : "";
+  }
+
+  document.querySelectorAll("[data-email-copy]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var addr = buildAddr(btn);
+      var label = btn.getAttribute("data-copy-label") || "Email copied";
+      if (!addr) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(addr).then(function () {
+          showToast(label);
+        }).catch(function () {
+          showToast(addr);
+        });
+      } else {
+        showToast(addr);
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-email-open]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var addr = buildAddr(btn);
+      if (addr) {
+        window.location.href = "mai" + "lto:" + addr;
+      }
+    });
+  });
+
   // 4. Publications live filter (year chips + search)
   var pubItems = document.querySelectorAll("[data-pub-item]");
   var filterChips = document.querySelectorAll("[data-pub-year-filter]");

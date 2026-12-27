@@ -1,0 +1,42 @@
+<section class="section">
+  <div class="container">
+    <div class="research-detail-list">
+      {% for area in site.data.research %}
+        <article class="research-detail-card" id="{{ area.id }}">
+          <div class="research-detail-card__head">
+            <div class="research-detail-card__meta">
+              <span class="research-card__index">{{ area.index }}</span>
+              <span class="research-card__icon" aria-hidden="true"><i class="bi {{ area.icon }}"></i></span>
+            </div>
+            <h2 class="research-detail-card__title">{{ area.title }}</h2>
+            <p class="research-detail-card__tagline">{{ area.tagline }}</p>
+          </div>
+
+          <p class="research-detail-card__summary">{{ area.summary }}</p>
+
+          {% if area.note %}
+            <div class="research-detail-card__note">
+              <i class="bi bi-stars"></i> {{ area.note }}
+            </div>
+          {% endif %}
+
+          {% if area.publications and area.publications.size > 0 %}
+            <div class="research-detail-card__pubs">
+              <div class="research-detail-card__pubs-label">Affiliated Publications</div>
+              <ul class="affiliated-pub-list">
+                {% for pub in area.publications %}
+                  <li>
+                    <a href="{{ pub.url }}" target="_blank" rel="noopener">
+                      <span class="affiliated-pub__title">{{ pub.title }}</span>
+                      <span class="affiliated-pub__meta">{{ pub.journal }} · {{ pub.year }} <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                  </li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

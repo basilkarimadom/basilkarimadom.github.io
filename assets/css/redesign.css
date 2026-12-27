@@ -2040,3 +2040,221 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Clickable Homepage Research Cards, Detailed Research Page & Team Coming Soon
+   -------------------------------------------------------------------------- */
+.research-card--link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: pointer;
+}
+
+.research-card__tagline {
+  font-size: 0.94rem;
+  line-height: 1.58;
+  color: var(--ink-secondary);
+  margin: 0 0 1.25rem;
+}
+
+.research-card__more {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--accent);
+  transition: gap var(--transition);
+}
+
+.research-card--link:hover .research-card__more {
+  gap: 0.65rem;
+}
+
+.research-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.research-detail-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+
+.research-detail-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.research-detail-card__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.18;
+  margin-bottom: 0.45rem;
+}
+
+.research-detail-card__tagline {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+}
+
+.research-detail-card__summary {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  max-width: 78ch;
+  margin-bottom: 1.25rem;
+}
+
+.research-detail-card__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.research-detail-card__pubs {
+  margin-top: 1.5rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border);
+}
+
+.research-detail-card__pubs-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 0.85rem;
+}
+
+.affiliated-pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.affiliated-pub-list a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1.25rem;
+  padding: 0.72rem 0.95rem;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.affiliated-pub-list a:hover {
+  border-color: rgba(22, 78, 70, 0.35);
+  background-color: var(--accent-soft);
+}
+
+.affiliated-pub__title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+  flex: 1;
+  min-width: 240px;
+}
+
+.affiliated-pub__meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.coming-soon-card {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1.75rem, 4vw, 3rem);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.coming-soon-card__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.75rem;
+}
+
+.coming-soon-card__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+  background-color: var(--brass-soft);
+  padding: 0.28rem 0.8rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 1rem;
+}
+
+.coming-soon-card h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.coming-soon-card p {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+  margin-bottom: 1rem;
+}
+
+.coming-soon-card__sub {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.coming-soon-card__actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.masked-email {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  letter-spacing: 0.01em;
+}
