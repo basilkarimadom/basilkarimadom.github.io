@@ -63,7 +63,6 @@ sections:
   - type: projects.html
     section_id: projects
     title: "Associated Funded Projects"
-    subtitle: "Listed on Masaryk University (CEITEC) institutional profile."
     items:
       - code: "GA24-10760S"
         period: "Jan 2024 – Dec 2026"

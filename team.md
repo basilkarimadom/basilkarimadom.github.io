@@ -4,6 +4,7 @@ title: Team
 eyebrow: "Future Group"
 subtitle: >-
   A dedicated space reserved for future students, researchers, and collaborators.
+permalink: /team/
 ---
 
 <div class="coming-soon-card">
