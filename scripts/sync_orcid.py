@@ -36,7 +36,49 @@ MONTHS = [
 
 # Prefixes or patterns to exclude from peer-reviewed journal articles
 SKIP_DOI_PREFIXES = ("10.2139/ssrn.",)
-SKIP_WORK_TYPES = {"preprint", "other", "book-chapter", "dataset", "dissertation-thesis"}
+SKIP_WORK_TYPES = {
+    "preprint",
+    "other",
+    "book-chapter",
+    "dataset",
+    "dissertation-thesis",
+    "correction",
+    "erratum",
+    "corrigendum",
+}
+SKIP_TITLE_PREFIXES = (
+    "front cover:",
+    "cover feature:",
+    "back cover:",
+    "correction:",
+    "correction to",
+    "corrigendum:",
+    "corrigendum to",
+    "erratum:",
+    "erratum to",
+    "author correction:",
+    "publisher correction:",
+    "addendum:",
+)
+# Known correction / cover DOIs to never pull into publications or news
+SKIP_DOIS = {
+    "10.1021/acs.jpcc.5c02312",
+    "10.1002/cphc.202200386",
+    "10.1002/cphc.202300744",
+}
+
+
+def is_excluded_work(title: str, doi: str = "", work_type: str = "") -> bool:
+    if doi and (doi in SKIP_DOIS or any(doi.startswith(p) for p in SKIP_DOI_PREFIXES)):
+        return True
+    if work_type and work_type.lower() in SKIP_WORK_TYPES:
+        return True
+    lower = title.lower().strip()
+    if any(lower.startswith(p) for p in SKIP_TITLE_PREFIXES):
+        return True
+    if re.search(r"\b(corrigendum|erratum)\b", lower):
+        return True
+    return False
 USER_AGENT = f"BasilKarimadomSiteSync/1.0 (https://basilkarimadom.github.io; orcid:{ORCID_ID})"
 
 
@@ -155,9 +197,8 @@ def extract_orcid_works() -> list[dict[str, Any]]:
         if not title:
             continue
 
-        # Skip journal cover/corrigendum entries from main article list
-        lower_title = title.lower()
-        if lower_title.startswith(("front cover:", "cover feature:", "back cover:", "correction:")):
+        # Skip journal cover/corrigendum/erratum entries from main article list
+        if is_excluded_work(title, work_type=wtype):
             continue
 
         # Extract DOI
@@ -167,7 +208,7 @@ def extract_orcid_works() -> list[dict[str, Any]]:
             if (eid.get("external-id-type") or "").lower() == "doi":
                 doi = norm_doi(eid.get("external-id-value"))
                 break
-        if not doi or any(doi.startswith(p) for p in SKIP_DOI_PREFIXES):
+        if not doi or is_excluded_work(title, doi=doi, work_type=wtype):
             continue
 
         journal = clean_text(((summary.get("journal-title") or {}).get("value")))
@@ -231,9 +272,8 @@ def main() -> int:
         if not year:
             continue
 
-        # Double-check Crossref title isn't a cover or correction
-        lower_title = title.lower()
-        if lower_title.startswith(("front cover:", "cover feature:", "back cover:", "correction:")):
+        # Double-check Crossref title/type isn't a cover or correction
+        if is_excluded_work(title, doi=doi):
             continue
 
         date_label = format_date_label(year, month)
