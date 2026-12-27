@@ -1,9 +1,6 @@
 ---
 layout: profile
 title: Profile
-subtitle: >-
-  Computational chemist studying surface reactivity, catalytic mechanisms, and
-  interfacial electronic structure across Europe, the Middle East, and India.
 
 sections:
   - type: profile_intro.html
@@ -41,6 +38,7 @@ sections:
         institute: "CEITEC · Masaryk University, Brno, Czech Republic"
         detail: "Radek Marek Research Group · Relativistic effects & NMR spectroscopy"
         year: "May 2026 – Present"
+        logo: "/assets/img/logos/ceitec_logo.png"
       - title: "Postdoctoral Researcher"
         institute: "Ben-Gurion University of the Negev, Beersheba, Israel"
         detail: "Group of Prof. Dan Meyerstein · Metal–water interfaces & radical chemistry"

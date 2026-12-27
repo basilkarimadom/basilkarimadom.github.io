@@ -1280,12 +1280,13 @@ p {
 }
 
 .timeline-entry__logo {
-  width: 56px;
-  height: 56px;
+  height: 52px;
+  width: auto;
+  max-width: 116px;
   object-fit: contain;
   flex-shrink: 0;
-  filter: grayscale(0.25);
-  opacity: 0.9;
+  filter: grayscale(0.2);
+  opacity: 0.92;
 }
 
 /* Grants / Funded Projects */
