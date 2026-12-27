@@ -1,5 +1,11 @@
-copyright: '&copy; Basil Karimadom'
+copyright: "&copy; Basil Raju Karimadom"
 links:
   - text: Google Scholar
-    url: 'https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en'
+    url: "https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en"
+    new_window: true
+  - text: ORCID
+    url: "https://orcid.org/0000-0002-1674-7796"
+    new_window: true
+  - text: MUNI / CEITEC
+    url: "https://www.muni.cz/en/people/257451-basil-raju"
     new_window: true

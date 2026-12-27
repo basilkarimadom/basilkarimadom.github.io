@@ -1,7 +1,8 @@
 - title: "Are computational approaches critically important for solving real-world problems?"
-  book: "In silico Approaches to Macromolecular Chemistry"
+  authors: "Radhey Shyam Yadav, Basil Raju Karimadom, Haya Kornweitz"
+  book: "In Silico Approaches to Macromolecular Chemistry"
   year: 2023
   publisher: "Elsevier"
-  url: "https://doi.org/10.1016/B978-0-323-90995-2.00006-0"   # or any link
-  ga: "/assets/img/ga/1B.jpg"     # optional graphical abstract image
-
+  doi: "10.1016/B978-0-323-90995-2.00006-0"
+  url: "https://doi.org/10.1016/B978-0-323-90995-2.00006-0"
+  ga: "/assets/img/ga/1B.jpg"

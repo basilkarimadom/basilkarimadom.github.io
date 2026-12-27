@@ -1,30 +1,30 @@
-<section class="page-section {{ section.background_style }}" id="{{ section.section_id }}">
-  <div class="container px-4 px-lg-5">
-    <h2 class="text-center mt-0">{{ section.title }}</h2>
-    <hr class="divider border border-primary border-2">
-    <div class="row gx-4 gx-lg-5 justify-content-center">
-      <!-- {#% assign cols = section.size | at_most: 4 %#} -->
-      {% assign cols = section.size %}
-      {% if cols > 4 %}
-        {% assign cols = 4 %}
-      {% endif %}
-
-      {% assign colsL = 12 | divided_by: cols %}
-      {% assign colsM = colsL | times: 2 %}
-
-      {% for service in section.services %}
-      <div class="col-lg-{{ colsL }} col-md-{{ colsM }} text-center">
-        <div class="mt-5">
-          <div class="mb-2"><i class="{{ service.icon }} bi text-primary" style="font-size: 64px;"></i></div>
-          <h3 class="h4 mb-2">{{ service.title }}</h3>
-          <div class="text-muted mb-0">
-            {{ service.text | markdownify }}
-            {% if service.url %}
-              <a href="{{ service.url }}"><i class="bi bi-link"></i></a>
-            {% endif %}
-          </div>
-        </div>
+<section class="section {{ section.background_class }}" id="{{ section.section_id | default: 'research' }}">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">{{ section.eyebrow | default: "Focus Areas" }}</div>
+        <h2 class="section-title">{{ section.title }}</h2>
+        {% if section.subtitle %}
+          <p class="section-desc">{{ section.subtitle }}</p>
+        {% endif %}
       </div>
+      {% if section.cta_url %}
+        <a class="text-link" href="{{ section.cta_url | relative_url }}">
+          {{ section.cta_label | default: "All publications" }} <i class="bi bi-arrow-right"></i>
+        </a>
+      {% endif %}
+    </div>
+
+    <div class="research-grid">
+      {% for service in section.services %}
+        <article class="research-card">
+          <div class="research-card__top">
+            <span class="research-card__index">0{{ forloop.index }}</span>
+            <span class="research-card__icon" aria-hidden="true"><i class="bi {{ service.icon }}"></i></span>
+          </div>
+          <h3 class="research-card__title">{{ service.title }}</h3>
+          <p class="research-card__text">{{ service.text }}</p>
+        </article>
       {% endfor %}
     </div>
   </div>

@@ -1,14 +1,17 @@
 # Site settings
 title: Basil Raju Karimadom
-description: > # this means to ignore newlines until "baseurl:"
+description: >-
+  Postdoctoral Researcher in computational chemistry and surface science at CEITEC,
+  Masaryk University (Brno). First-principles DFT studies of catalysis, interfacial
+  chemistry, radical reactions, and molecular structure.
 repository: basilkarimadom/basilkarimadom.github.io
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://basilkarimadom.github.io" # the base hostname & protocol for your site
-author: Copyright &copy; 2025 - Basil Karimadom
+baseurl: ""
+url: "https://basilkarimadom.github.io"
+author: "Basil Raju Karimadom"
 lang: en_US
 
 # Build settings
-safe: true # always trues on github-pages, disables _plugins/
+safe: true
 markdown: kramdown
 sass:
   indentWidth: 4

@@ -1,0 +1,26 @@
+<section class="section" id="{{ section.section_id | default: 'projects' }}">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">Funding &amp; Research Projects</div>
+        <h2 class="section-title">{{ section.title | default: "Active Projects at CEITEC" }}</h2>
+        {% if section.subtitle %}
+          <p class="section-desc">{{ section.subtitle }}</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="grants-grid">
+      {% for project in section.items %}
+        <article class="grant-card">
+          <div class="grant-card__code">{{ project.code }} · {{ project.period }}</div>
+          <h3 class="grant-card__title">{{ project.title }}</h3>
+          <p class="grant-card__meta">
+            <strong>PI:</strong> {{ project.pi }}<br />
+            <strong>Funder:</strong> {{ project.funder }}
+          </p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

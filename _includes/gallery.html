@@ -1,46 +1,50 @@
-<section id="{{ section.section_id }}" class="page-section gallery-section">
+<section class="section{% if section.alt %} section--alt{% endif %}" id="{{ section.section_id }}">
   <div class="container">
-    <div class="text-center">
-      <h2 class="mt-0">{{ section.title }}</h2>
-      {% if section.subtitle %}
-        <p class="text-white-75 mb-4">{{ section.subtitle }}</p>
-      {% endif %}
-      <hr class="divider" />
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">{{ section.eyebrow | default: "Archive" }}</div>
+        <h2 class="section-title">{{ section.title }}</h2>
+        {% if section.subtitle %}
+          <p class="section-desc">{{ section.subtitle }}</p>
+        {% endif %}
+      </div>
     </div>
 
-    {% assign items = site.data[section.data] %}
-
-    <div class="gallery-grid" data-gallery="{{ section.section_id }}">
-      {% for item in items %}
-        <figure class="gallery-card">
-          <a href="{{ item.image }}" class="gallery-link" title="{{ item.caption | escape }}">
-            <div class="gallery-frame">
-              <img src="{{ item.image }}" alt="{{ item.caption | escape }}">
+    {% if section.source == "graphical_abstracts" %}
+      <div class="gallery-grid">
+        {% for cover in site.data.covers %}
+          <figure class="gallery-card">
+            <div class="gallery-card__frame gallery-card__frame--contain">
+              <a href="{{ cover.image | relative_url }}" data-lightbox="{{ cover.image | relative_url }}" data-caption="{{ cover.title | escape }} — {{ cover.journal }} ({{ cover.year }})">
+                <img src="{{ cover.image | relative_url }}" alt="{{ cover.title | escape }}" loading="lazy" />
+              </a>
             </div>
-          </a>
-          {% if item.caption %}
-            <figcaption class="gallery-caption">{{ item.caption }}</figcaption>
+            <figcaption class="gallery-card__caption">
+              <strong>{{ cover.badge | default: "Journal Cover" }}:</strong> {{ cover.journal }} ({{ cover.year }})
+            </figcaption>
+          </figure>
+        {% endfor %}
+        {% for pub in site.data.publications %}
+          {% if pub.ga %}
+            <figure class="gallery-card">
+              <div class="gallery-card__frame gallery-card__frame--contain">
+                <a href="{{ pub.ga | relative_url }}" data-lightbox="{{ pub.ga | relative_url }}" data-caption="{{ pub.title | escape }} — {{ pub.journal }} ({{ pub.year }})">
+                  <img src="{{ pub.ga | relative_url }}" alt="{{ pub.title | escape }}" loading="lazy" />
+                </a>
+              </div>
+              <figcaption class="gallery-card__caption">
+                {{ pub.journal }} ({{ pub.year }}) — {{ pub.title | truncate: 78 }}
+              </figcaption>
+            </figure>
           {% endif %}
-        </figure>
-      {% endfor %}
-    </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="gallery-placeholder">
+        <i class="bi {{ section.icon | default: 'bi-images' }}"></i>
+        <h3 style="font-family: var(--font-serif); font-size: 1.35rem; color: var(--ink);">{{ section.empty_title | default: "Coming Soon" }}</h3>
+        <p>{{ section.empty_text }}</p>
+      </div>
+    {% endif %}
   </div>
 </section>
-
-<script>
-  window.addEventListener("load", function () {
-    if (window.SimpleLightbox) {
-      // one gallery per section (conferences and posters separate)
-      document.querySelectorAll('.gallery-grid[data-gallery]').forEach(function(grid){
-        new SimpleLightbox(grid.querySelectorAll('a.gallery-link'), {
-          captions: true,
-          captionSelector: 'self',
-          captionType: 'attr',
-          captionAttribute: 'title',
-          close: true,
-          showCounter: true
-        });
-      });
-    }
-  });
-</script>

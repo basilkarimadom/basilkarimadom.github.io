@@ -1,40 +1,32 @@
-<section id="{{ include.section.section_id | default: 'social' }}" class="page-section bg-light">
+<section class="section" id="{{ section.section_id | default: 'social' }}">
   <div class="container">
-    <h2 class="text-center mt-0">{{ include.section.title }}</h2>
-    <hr class="divider" />
-
-    <div class="row g-4 justify-content-center">
-
-      {% for post in include.section.posts %}
-      <div class="col-lg-4 col-md-6">
-        <div class="p-4 h-100 shadow-sm rounded bg-white">
-          <div class="d-flex align-items-center mb-2">
-            <i class="bi bi-twitter-x me-2"></i>
-            <strong>{{ post.author }}</strong>
-          </div>
-
-          <p class="mb-3 text-muted">
-            {{ post.text }}
-          </p>
-
-          <a href="{{ post.url }}"
-             target="_blank"
-             rel="noopener"
-             class="btn btn-sm btn-outline-dark">
-            View on X →
-          </a>
-        </div>
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">{{ section.eyebrow | default: "News & Activity" }}</div>
+        <h2 class="section-title">{{ section.title }}</h2>
       </div>
-      {% endfor %}
-
+      {% if section.handle %}
+        <a class="text-link" href="https://x.com/{{ section.handle }}" target="_blank" rel="noopener">
+          <i class="bi bi-twitter-x"></i> Follow @{{ section.handle }}
+        </a>
+      {% endif %}
     </div>
 
-    <div class="text-center mt-4">
-      <a href="https://x.com/{{ include.section.handle }}"
-         target="_blank"
-         class="btn btn-dark">
-        Follow on X
-      </a>
+    <div class="updates-list">
+      {% for post in section.posts %}
+        <article class="update-row">
+          <div>
+            <div class="update-row__date">{{ post.date | default: "Update" }}</div>
+            {% if post.tag %}<span class="update-row__tag">{{ post.tag }}</span>{% endif %}
+          </div>
+          <p class="update-row__text">{{ post.text }}</p>
+          {% if post.url %}
+            <a class="update-row__link" href="{{ post.url }}" target="_blank" rel="noopener">
+              {{ post.link_label | default: "Read more" }} <i class="bi bi-arrow-up-right"></i>
+            </a>
+          {% endif %}
+        </article>
+      {% endfor %}
     </div>
   </div>
 </section>

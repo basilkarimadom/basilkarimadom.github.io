@@ -1,14 +1,44 @@
-<!-- no footer at all! -->
-<footer class="bg-light py-5">
-  <div class="container px-4 px-lg-5">
-    <div class="small text-center text-muted">
-      {{ site.data.footer.copyright }}
-      &nbsp;
-      {% for link in site.data.footer.links %}
-          <a href="{{ link.url }}" {% assign new_window_is_not_empty = link.new_window | is_not_empty %}
-          {% if new_window_is_not_empty %}target="_blank" rel="noopener"
-          {% endif %}>{{ link.text }}</a>
-      {% endfor %} 
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">{{ site.title }}</div>
+        <p class="footer-bio">
+          Postdoctoral Researcher in the Radek Marek Research Group at CEITEC, Masaryk University, Brno.
+          First-principles computational chemistry, surface catalysis, and interfacial reactivity.
+        </p>
+      </div>
+
+      <div>
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-list">
+          {% for item in site.data.menus.header %}
+            <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-heading">Academic Profiles</div>
+        <ul class="footer-list">
+          <li><a href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener">ORCID · 0000-0002-1674-7796</a></li>
+          <li><a href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.muni.cz/en/people/257451-basil-raju" target="_blank" rel="noopener">Masaryk University (CEITEC)</a></li>
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57701903900" target="_blank" rel="noopener">Scopus Author Profile</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/JTU-5476-2023" target="_blank" rel="noopener">Web of Science</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; {{ site.time | date: "%Y" }} Basil Raju Karimadom · Brno, Czech Republic</div>
+      <div class="footer-socials">
+        <a href="mailto:basil.raju@ceitec.muni.cz" aria-label="Email CEITEC" title="basil.raju@ceitec.muni.cz"><i class="bi bi-envelope"></i></a>
+        <a href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid"></i></a>
+        <a href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://x.com/Basilkarimadom" target="_blank" rel="noopener" aria-label="X" title="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.linkedin.com/in/basilkarimadom/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
     </div>
   </div>
 </footer>

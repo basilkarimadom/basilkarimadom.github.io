@@ -1,51 +1,30 @@
-<section class="page-section {{ section.background_style }} profile-timeline-strip" id="{{ section.section_id }}">
-  <div class="container px-4 px-lg-5">
-
-    <div class="timeline-ribbon-wrap">
-      <div class="timeline-ribbon"></div>
-
-      <div class="timeline-ribbon-items">
-        {% for action in section.actions %}
-          {% assign is_top = forloop.index0 | modulo: 2 %}
-          <div class="timeline-item {% if is_top == 0 %}is-top{% else %}is-bottom{% endif %}">
-
-            <!-- TOP ZONE (above ribbon) -->
-            <div class="timeline-top">
-              {% if is_top == 0 %}
-                <div class="timeline-content">
-                  <div class="timeline-year">{{ action.year }}</div>
-                  <div class="timeline-text text-white-75">
-                    <div class="timeline-title">{{ action.title }}</div>
-                    <div class="timeline-inst">{{ action.institute }}</div>
-                  </div>
-                </div>
-              {% else %}
-                <img class="timeline-logo" src="{{ action.logo }}" alt="{{ action.institute }} logo">
-              {% endif %}
-            </div>
-
-            <!-- CONNECTOR TO RIBBON -->
-            <div class="timeline-connector"></div>
-
-            <!-- BOTTOM ZONE (below ribbon) -->
-            <div class="timeline-bottom">
-              {% if is_top == 0 %}
-                <img class="timeline-logo" src="{{ action.logo }}" alt="{{ action.institute }} logo">
-              {% else %}
-                <div class="timeline-content">
-                  <div class="timeline-year">{{ action.year }}</div>
-                  <div class="timeline-text text-white-75">
-                    <div class="timeline-title">{{ action.title }}</div>
-                    <div class="timeline-inst">{{ action.institute }}</div>
-                  </div>
-                </div>
-              {% endif %}
-            </div>
-
-          </div>
-        {% endfor %}
+<section class="section section--alt" id="{{ section.section_id | default: 'journey' }}">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <div class="eyebrow">Trajectory</div>
+        <h2 class="section-title">{{ section.title | default: "Academic Journey" }}</h2>
       </div>
     </div>
 
+    <ol class="timeline">
+      {% for action in section.actions %}
+        <li class="timeline-entry">
+          <div class="timeline-entry__year">{{ action.year }}</div>
+          <div class="timeline-entry__body">
+            <div>
+              <h3 class="timeline-entry__title">{{ action.title }}</h3>
+              <div class="timeline-entry__inst">{{ action.institute }}</div>
+              {% if action.detail %}
+                <div class="timeline-entry__detail">{{ action.detail }}</div>
+              {% endif %}
+            </div>
+            {% if action.logo %}
+              <img class="timeline-entry__logo" src="{{ action.logo | relative_url }}" alt="{{ action.institute }} logo" loading="lazy" />
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
   </div>
 </section>

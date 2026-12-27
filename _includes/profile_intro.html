@@ -1,22 +1,52 @@
-<section class="page-section {{ section.background_style }} profile-intro-strip">
-  <div class="container px-4 px-lg-5">
-    <div class="row align-items-center gx-5 gy-4">
-
-      <div class="col-md-4 col-lg-4 text-center">
-        <img
-          src="{{ section.image }}"
-          alt="Profile portrait"
-          class="img-fluid rounded-4 shadow"
-          style="max-width: 260px;"
-        />
+<section class="section">
+  <div class="container">
+    <div class="profile-card">
+      <div class="profile-sidebar">
+        <img class="profile-sidebar__photo" src="{{ section.image | relative_url }}" alt="Portrait of Basil Raju Karimadom" />
+        <ul class="profile-facts">
+          <li>
+            <span class="profile-facts__key">Position</span>
+            <span class="profile-facts__val">Postdoctoral Researcher</span>
+          </li>
+          <li>
+            <span class="profile-facts__key">Group</span>
+            <span class="profile-facts__val">Radek Marek Research Group</span>
+          </li>
+          <li>
+            <span class="profile-facts__key">Institute</span>
+            <span class="profile-facts__val">CEITEC, Masaryk University</span>
+          </li>
+          <li>
+            <span class="profile-facts__key">Location</span>
+            <span class="profile-facts__val">Brno, Czech Republic</span>
+          </li>
+          <li>
+            <span class="profile-facts__key">Email</span>
+            <a class="profile-facts__val" href="mailto:basil.raju@ceitec.muni.cz" style="color: var(--accent);">basil.raju@ceitec.muni.cz</a>
+          </li>
+          <li>
+            <span class="profile-facts__key">ORCID</span>
+            <a class="profile-facts__val" href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener">0000-0002-1674-7796</a>
+          </li>
+        </ul>
       </div>
 
-      <div class="col-md-8 col-lg-8">
-        <div class="text-white-75 profile-intro-text">
-          {{ section.text | markdownify }}
+      <div class="profile-bio">
+        <h2>Basil Raju Karimadom, Ph.D.</h2>
+        <div class="profile-bio__role">Computational Chemistry · Surface Science · Catalysis · Relativistic &amp; Solid-State NMR</div>
+
+        {{ section.text | markdownify }}
+
+        <div class="profile-links-row">
+          <a class="pill-link" href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener"><i class="ai ai-orcid"></i> ORCID</a>
+          <a class="pill-link" href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+          <a class="pill-link" href="https://www.muni.cz/en/people/257451-basil-raju" target="_blank" rel="noopener"><i class="bi bi-building"></i> MUNI Profile</a>
+          <a class="pill-link" href="https://www.scopus.com/authid/detail.uri?authorId=57701903900" target="_blank" rel="noopener"><i class="ai ai-scopus"></i> Scopus</a>
+          <a class="pill-link" href="https://www.webofscience.com/wos/author/record/JTU-5476-2023" target="_blank" rel="noopener"><i class="ai ai-researcherid"></i> Web of Science</a>
+          <a class="pill-link" href="https://www.linkedin.com/in/basilkarimadom/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          <a class="pill-link" href="https://x.com/Basilkarimadom" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i> X</a>
         </div>
       </div>
-
     </div>
   </div>
 </section>

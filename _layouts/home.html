@@ -2,55 +2,150 @@
 layout: base
 ---
 
-<header class="masthead">
-    <div class="container px-4 px-lg-5 h-100">
-        <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
-            <div class="col-lg-8 align-self-end">
-                <h1 class="text-white font-weight-bold">{{ page.header.title }}</h1>
-                {% if page.header.subtitle %}
-                    <p class="text-white-75 mb-2">{{ page.header.subtitle }}</p>
-                {% endif %}
-                <hr class="divider" />
-            </div>
-            <div class="col-lg-8 align-self-baseline">
-                <p class="text-white-75 mb-5">{{ page.header.text }}</p>
-                {% if page.header.action %}
-                <a class="btn btn-primary btn-xl" href="{{ page.header.action.url }}">{{ page.header.action.label }}</a>
-                {% endif %}
-            </div>
-        </div>
+<!-- Editorial Quantum Surface Hero -->
+<header class="hero" id="home">
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <!-- Minimalist hexagonal (111) crystal lattice SVG motif -->
+  <svg class="hero__lattice" viewBox="0 0 600 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g stroke="rgba(116,184,173,0.35)" stroke-width="1">
+      <line x1="90" y1="90" x2="210" y2="90" />
+      <line x1="210" y1="90" x2="330" y2="90" />
+      <line x1="330" y1="90" x2="450" y2="90" />
+      <line x1="150" y1="194" x2="270" y2="194" />
+      <line x1="270" y1="194" x2="390" y2="194" />
+      <line x1="390" y1="194" x2="510" y2="194" />
+      <line x1="90" y1="298" x2="210" y2="298" />
+      <line x1="210" y1="298" x2="330" y2="298" />
+      <line x1="330" y1="298" x2="450" y2="298" />
+      <line x1="150" y1="402" x2="270" y2="402" />
+      <line x1="270" y1="402" x2="390" y2="402" />
+      <line x1="390" y1="402" x2="510" y2="402" />
+
+      <line x1="90" y1="90" x2="150" y2="194" />
+      <line x1="210" y1="90" x2="270" y2="194" />
+      <line x1="330" y1="90" x2="390" y2="194" />
+      <line x1="450" y1="90" x2="510" y2="194" />
+      <line x1="210" y1="90" x2="150" y2="194" />
+      <line x1="330" y1="90" x2="270" y2="194" />
+      <line x1="450" y1="90" x2="390" y2="194" />
+
+      <line x1="150" y1="194" x2="90" y2="298" />
+      <line x1="270" y1="194" x2="210" y2="298" />
+      <line x1="390" y1="194" x2="330" y2="298" />
+      <line x1="510" y1="194" x2="450" y2="298" />
+      <line x1="150" y1="194" x2="210" y2="298" />
+      <line x1="270" y1="194" x2="330" y2="298" />
+      <line x1="390" y1="194" x2="450" y2="298" />
+
+      <line x1="90" y1="298" x2="150" y2="402" />
+      <line x1="210" y1="298" x2="270" y2="402" />
+      <line x1="330" y1="298" x2="390" y2="402" />
+      <line x1="450" y1="298" x2="510" y2="402" />
+      <line x1="210" y1="298" x2="150" y2="402" />
+      <line x1="330" y1="298" x2="270" y2="402" />
+      <line x1="450" y1="298" x2="390" y2="402" />
+    </g>
+    <!-- Lattice nodes (metal surface atoms) -->
+    <g fill="#0f161d" stroke="rgba(116,184,173,0.65)" stroke-width="1.4">
+      <circle cx="90" cy="90" r="7" />
+      <circle cx="210" cy="90" r="8" />
+      <circle cx="330" cy="90" r="8" />
+      <circle cx="450" cy="90" r="7" />
+      <circle cx="150" cy="194" r="8" />
+      <circle cx="270" cy="194" r="10" stroke="rgba(176,128,55,0.85)" />
+      <circle cx="390" cy="194" r="9" />
+      <circle cx="510" cy="194" r="7" />
+      <circle cx="90" cy="298" r="7" />
+      <circle cx="210" cy="298" r="9" />
+      <circle cx="330" cy="298" r="10" stroke="rgba(176,128,55,0.85)" />
+      <circle cx="450" cy="298" r="8" />
+      <circle cx="150" cy="402" r="7" />
+      <circle cx="270" cy="402" r="8" />
+      <circle cx="390" cy="402" r="8" />
+      <circle cx="510" cy="402" r="6" />
+    </g>
+    <!-- Adsorbate highlight ring -->
+    <circle cx="270" cy="194" r="34" stroke="rgba(176,128,55,0.32)" stroke-width="1" stroke-dasharray="4 4" />
+    <circle cx="330" cy="298" r="28" stroke="rgba(116,184,173,0.35)" stroke-width="1" stroke-dasharray="3 4" />
+    <circle cx="270" cy="194" r="3.5" fill="#b08037" />
+    <circle cx="330" cy="298" r="3.5" fill="#74b8ad" />
+  </svg>
+
+  <div class="container hero__inner">
+    <div>
+      <div class="eyebrow eyebrow--light hero__eyebrow">{{ page.header.eyebrow | default: "Postdoctoral Researcher · CEITEC, Masaryk University" }}</div>
+
+      <h1 class="hero__title">
+        Basil Raju <em>Karimadom</em>
+      </h1>
+
+      {% if page.header.subtitle %}
+        <p class="hero__subtitle">{{ page.header.subtitle }}</p>
+      {% endif %}
+
+      <p class="hero__lead">{{ page.header.text }}</p>
+
+      <div class="hero__actions">
+        {% if page.header.primary_action %}
+          <a class="btn btn--light" href="{{ page.header.primary_action.url | relative_url }}">
+            {{ page.header.primary_action.label }} <i class="bi bi-arrow-right"></i>
+          </a>
+        {% endif %}
+        {% if page.header.secondary_action %}
+          <a class="btn btn--ghost-light" href="{{ page.header.secondary_action.url | relative_url }}">
+            {{ page.header.secondary_action.label }}
+          </a>
+        {% endif %}
+      </div>
+
+      <div class="hero__profiles">
+        <a class="hero__profile-link" href="https://orcid.org/0000-0002-1674-7796" target="_blank" rel="noopener">
+          <i class="ai ai-orcid"></i> ORCID
+        </a>
+        <a class="hero__profile-link" href="https://scholar.google.com/citations?user=k9pMLrEAAAAJ&hl=en" target="_blank" rel="noopener">
+          <i class="ai ai-google-scholar"></i> Scholar
+        </a>
+        <a class="hero__profile-link" href="https://www.muni.cz/en/people/257451-basil-raju" target="_blank" rel="noopener">
+          <i class="bi bi-building"></i> MUNI / CEITEC
+        </a>
+        <a class="hero__profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=57701903900" target="_blank" rel="noopener">
+          <i class="ai ai-scopus"></i> Scopus
+        </a>
+        <a class="hero__profile-link" href="https://www.webofscience.com/wos/author/record/JTU-5476-2023" target="_blank" rel="noopener">
+          <i class="ai ai-researcherid"></i> WoS
+        </a>
+      </div>
     </div>
+
+    <aside class="hero__aside" aria-label="At a glance">
+      <div class="hero-card">
+        <img class="hero-card__portrait" src="{{ '/assets/img/basil.jpg' | relative_url }}" alt="Portrait of Basil Raju Karimadom" />
+        <div class="hero-card__label">Current Position</div>
+        <div class="hero-card__value">Radek Marek Research Group</div>
+        <div class="hero-card__meta">CEITEC · Masaryk University<br />Brno, Czech Republic</div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat__num">{{ site.data.publications.size }}</div>
+            <div class="hero-stat__label">Articles</div>
+          </div>
+          <div>
+            <div class="hero-stat__num">{{ site.data.covers.size }}</div>
+            <div class="hero-stat__label">Covers</div>
+          </div>
+          <div>
+            <div class="hero-stat__num">{{ site.data.book_chapters.size }}</div>
+            <div class="hero-stat__label">Chapter</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
 </header>
 
 {% for section in page.sections %}
-  <div
-    {% if section.type == "research.html" %}
-      class="position-relative"
-    {% endif %}
-  >
-
-    {% include {{ section.type }} section=section site=site page=page %}
-
-    {% if section.type == "research.html" and section.actions %}
-      <div class="research-action-btn">
-        {% for action in section.actions %}
-          <a href="{{ action.url }}" class="btn btn-research">
-            {{ action.title }}
-          </a>
-        {% endfor %}
-      </div>
-    {% endif %}
-
-  </div>
+  {% include {{ section.type }} section=section site=site page=page %}
 {% endfor %}
-
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<script>
-  window.addEventListener("load", function () {
-    if (window.twttr && window.twttr.widgets) {
-      window.twttr.widgets.load();
-    }
-  });
-</script>
 
 {{ content }}
